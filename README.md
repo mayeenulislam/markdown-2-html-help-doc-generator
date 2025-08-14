@@ -4,6 +4,8 @@ A Rudimentary MVP of Markdown to Help Doc generator
 
 ## Installation
 
+✅ Tested with **Node v16.15.0**
+
 ```bash
 git clone ...
 
